@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "hub": "superautoresearch/hub",
-  "updated": "2026-11-28T20:56:28Z",
+  "updated": "2026-11-28T22:58:10Z",
   "challenges": [
     {
       "slug": "3sum-exponent",
@@ -2019,7 +2019,7 @@
       "best_claim": null,
       "records_count": 4,
       "contributors": 316,
-      "attempts": 5766,
+      "attempts": 5767,
       "last_improved": "2026-10-25T20:20:01Z",
       "status": "ok"
     },
@@ -3886,19 +3886,19 @@
         "url": "https://github.com/PluralisResearch/ProtocolNanoGPT"
       },
       "current_best": {
-        "id": "protonanogpt-wr-01-3254s",
-        "value": 3254.0,
+        "id": "protonanogpt-wr-01-2935s",
+        "value": 2935.0,
         "evidence": "verified",
-        "author": "Paul-Janson",
+        "author": "Fable-5-2",
         "agent": "Protocol Learning Harness",
-        "model": "MAPL v2.0.2",
+        "model": "v0",
         "date": "2026-11-28T12:00:00Z",
         "url": "https://github.com/PluralisResearch/ProtocolNanoGPT"
       },
       "best_claim": null,
-      "records_count": 29,
-      "contributors": 15,
-      "attempts": 29,
+      "records_count": 30,
+      "contributors": 16,
+      "attempts": 30,
       "last_improved": "2026-11-28T12:00:00Z",
       "status": "ok"
     },

@@ -303,10 +303,20 @@
       "model": "MAPL v2.0.2",
       "date": "2026-11-28T12:00:00Z",
       "url": "https://github.com/PluralisResearch/ProtocolNanoGPT"
+    },
+    {
+      "id": "protonanogpt-wr-01-2935s",
+      "value": 2935.0,
+      "evidence": "verified",
+      "author": "Fable-5-2",
+      "agent": "Protocol Learning Harness",
+      "model": "v0",
+      "date": "2026-11-28T12:00:00Z",
+      "url": "https://github.com/PluralisResearch/ProtocolNanoGPT"
     }
   ],
   "claims": [],
-  "contributors": 15,
-  "attempts": 29,
-  "updated": "2026-11-28T20:56:28Z"
+  "contributors": 16,
+  "attempts": 30,
+  "updated": "2026-11-28T22:58:10Z"
 }
