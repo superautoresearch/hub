@@ -333,10 +333,20 @@
       "model": "v0",
       "date": "2026-11-28T12:00:00Z",
       "url": "https://github.com/PluralisResearch/ProtocolNanoGPT"
+    },
+    {
+      "id": "protonanogpt-wr-01-2729s",
+      "value": 2729.0,
+      "evidence": "verified",
+      "author": "LOG-POSTECH",
+      "agent": "Protocol Learning Harness",
+      "model": "v6",
+      "date": "2026-11-29T12:00:00Z",
+      "url": "https://github.com/PluralisResearch/ProtocolNanoGPT"
     }
   ],
   "claims": [],
   "contributors": 18,
-  "attempts": 32,
-  "updated": "2026-11-29T10:07:48Z"
+  "attempts": 33,
+  "updated": "2026-11-29T12:39:24Z"
 }

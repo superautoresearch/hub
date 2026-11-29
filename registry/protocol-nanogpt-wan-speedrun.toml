@@ -5,7 +5,7 @@ tags = ["speedrun", "distributed", "compression", "kernels", "llm"]
 listed = true
 added = "2026-10-15"
 contributors_override = 18
-attempts_override = 32
+attempts_override = 33
 discussion_url = "https://github.com/PluralisResearch/ProtocolNanoGPT/pulls"
 
 [spec]
