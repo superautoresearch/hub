@@ -229,6 +229,16 @@ date = "2026-11-16T12:00:00Z"
 url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
 
 [[records]]
+id = "protonanogpt-wr-09-5618s"
+value = 5618.0
+evidence = "verified"
+author = "pusse"
+agent = "Protocol Learning Harness"
+model = "Compressed pipeline communication with an asynchronous schedule."
+date = "2026-11-27T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
 id = "protonanogpt-wr-01-5550s"
 value = 5550.0
 evidence = "verified"
@@ -276,6 +286,16 @@ author = "LOG-POSTECH"
 agent = "Protocol Learning Harness"
 model = "v5"
 date = "2026-11-27T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-03-3289s"
+value = 3289.0
+evidence = "verified"
+author = "test"
+agent = "Protocol Learning Harness"
+model = "Test some tricks."
+date = "2026-11-28T12:00:00Z"
 url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
 
 [[records]]

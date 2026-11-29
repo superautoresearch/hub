@@ -4,7 +4,7 @@ owners = ["CrocSwap", "openai"]
 tags = ["lean", "algorithms", "big-o", "arithmetic"]
 listed = true
 added = "2026-10-08"
-contributors_override = 263
+contributors_override = 270
 attempts_override = 7563
 discussion_url = "https://github.com/CrocSwap/integer-mult-bounds/discussions"
 

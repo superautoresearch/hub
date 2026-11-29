@@ -4,8 +4,8 @@ owners = ["PluralisResearch"]
 tags = ["speedrun", "distributed", "compression", "kernels", "llm"]
 listed = true
 added = "2026-10-15"
-contributors_override = 16
-attempts_override = 30
+contributors_override = 18
+attempts_override = 32
 discussion_url = "https://github.com/PluralisResearch/ProtocolNanoGPT/pulls"
 
 [spec]

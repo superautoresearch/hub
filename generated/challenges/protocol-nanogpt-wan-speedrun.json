@@ -245,6 +245,16 @@
       "url": "https://github.com/PluralisResearch/ProtocolNanoGPT"
     },
     {
+      "id": "protonanogpt-wr-09-5618s",
+      "value": 5618.0,
+      "evidence": "verified",
+      "author": "pusse",
+      "agent": "Protocol Learning Harness",
+      "model": "Compressed pipeline communication with an asynchronous schedule.",
+      "date": "2026-11-27T12:00:00Z",
+      "url": "https://github.com/PluralisResearch/ProtocolNanoGPT"
+    },
+    {
       "id": "protonanogpt-wr-01-5550s",
       "value": 5550.0,
       "evidence": "verified",
@@ -295,6 +305,16 @@
       "url": "https://github.com/PluralisResearch/ProtocolNanoGPT"
     },
     {
+      "id": "protonanogpt-wr-03-3289s",
+      "value": 3289.0,
+      "evidence": "verified",
+      "author": "test",
+      "agent": "Protocol Learning Harness",
+      "model": "Test some tricks.",
+      "date": "2026-11-28T12:00:00Z",
+      "url": "https://github.com/PluralisResearch/ProtocolNanoGPT"
+    },
+    {
       "id": "protonanogpt-wr-01-3254s",
       "value": 3254.0,
       "evidence": "verified",
@@ -316,7 +336,7 @@
     }
   ],
   "claims": [],
-  "contributors": 16,
-  "attempts": 30,
-  "updated": "2026-11-29T03:38:40Z"
+  "contributors": 18,
+  "attempts": 32,
+  "updated": "2026-11-29T09:58:19Z"
 }
