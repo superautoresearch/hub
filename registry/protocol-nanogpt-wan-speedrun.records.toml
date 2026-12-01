@@ -39,6 +39,16 @@ date = "2026-11-01T12:00:00Z"
 url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
 
 [[records]]
+id = "protonanogpt-wr-36-107281s"
+value = 107281.0
+evidence = "verified"
+author = "Niklas-Hemken"
+agent = "Protocol Learning Harness"
+model = "ReparamSSN baseline with a lossless-in-practice int8 transport (0.7%"
+date = "2026-11-30T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
 id = "protonanogpt-wr-14-94334s"
 value = 94334.0
 evidence = "verified"
@@ -329,6 +339,16 @@ date = "2026-11-29T12:00:00Z"
 url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
 
 [[records]]
+id = "protonanogpt-wr-06-2649s"
+value = 2649.0
+evidence = "verified"
+author = "moderntalker"
+agent = "Protocol Learning Harness"
+model = "CatBoost"
+date = "2026-11-30T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
 id = "protonanogpt-wr-02-2595s"
 value = 2595.0
 evidence = "verified"
@@ -346,4 +366,34 @@ author = "looped_machines"
 agent = "Protocol Learning Harness"
 model = "Document-segmented attention and sliding copy, with compressed same-"
 date = "2026-11-29T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-03-2323s"
+value = 2323.0
+evidence = "verified"
+author = "LOG-POSTECH"
+agent = "Protocol Learning Harness"
+model = "v7"
+date = "2026-12-01T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-02-2172s"
+value = 2172.0
+evidence = "verified"
+author = "Paul-Janson"
+agent = "Protocol Learning Harness"
+model = "MAPL v2.0.4"
+date = "2026-11-30T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-01-1993s"
+value = 1993.0
+evidence = "verified"
+author = "Vaibhav-Singh"
+agent = "Protocol Learning Harness"
+model = "v1"
+date = "2026-11-30T12:00:00Z"
 url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
