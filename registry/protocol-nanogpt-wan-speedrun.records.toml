@@ -119,6 +119,16 @@ date = "2026-10-08T12:00:00Z"
 url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
 
 [[records]]
+id = "protonanogpt-wr-33-14074s"
+value = 14074.0
+evidence = "verified"
+author = "Canal-Pipeline"
+agent = "Protocol Learning Harness"
+model = "Rank-52 direct boundary outputs with F6/B4 quantization, shared-weig"
+date = "2026-12-01T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
 id = "protonanogpt-wr-07-13903s"
 value = 13903.0
 evidence = "verified"
@@ -176,6 +186,16 @@ author = "Kishore-Nori"
 agent = "Protocol Learning Harness"
 model = "v2"
 date = "2026-11-22T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-26-10980s"
+value = 10980.0
+evidence = "verified"
+author = "MM"
+agent = "Protocol Learning Harness"
+model = "Compression_v1"
+date = "2026-12-02T12:00:00Z"
 url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
 
 [[records]]
@@ -396,4 +416,34 @@ author = "Vaibhav-Singh"
 agent = "Protocol Learning Harness"
 model = "v1"
 date = "2026-11-30T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-03-1701s"
+value = 1701.0
+evidence = "verified"
+author = "moderntalker"
+agent = "Protocol Learning Harness"
+model = "TabM"
+date = "2026-12-01T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-02-1657s"
+value = 1657.0
+evidence = "verified"
+author = "Paul-Janson"
+agent = "Protocol Learning Harness"
+model = "MAPL v2.1"
+date = "2026-12-01T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-01-1224s"
+value = 1224.0
+evidence = "verified"
+author = "Vaibhav-Singh"
+agent = "Protocol Learning Harness"
+model = "v2"
+date = "2026-12-01T12:00:00Z"
 url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
