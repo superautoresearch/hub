@@ -5,7 +5,7 @@ tags = ["lean", "algebra", "automated-reasoning", "formal-verification"]
 listed = true
 added = "2026-10-15"
 contributors_override = 70
-attempts_override = 1247
+attempts_override = 1248
 discussion_url = "https://github.com/teorth/equational_theories"
 
 [spec]
