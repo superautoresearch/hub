@@ -4,8 +4,8 @@ owners = ["google-deepmind"]
 tags = ["lean", "formal-verification", "number-theory", "combinatorics", "erdos"]
 listed = true
 added = "2026-10-15"
-contributors_override = 417
-attempts_override = 7090
+contributors_override = 419
+attempts_override = 7101
 discussion_url = "https://github.com/google-deepmind/formal-conjectures/pulls"
 
 [spec]
