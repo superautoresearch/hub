@@ -85,3 +85,14 @@ model = "claude-opus-5.5"
 date = "2026-10-10T12:00:00Z"
 pr = 9
 url = "https://github.com/leansolving/SqueezeBench/tree/main/SqueezeBench/Problems/RuzsaSzemeredi/Records/Lower/V009"
+
+[[records]]
+id = "squeezebench-v010"
+value = 10.0
+evidence = "verified"
+author = "gon-alo-perdig-o"
+agent = "SqueezeBench Harness"
+model = "Gonçalo Perdigão"
+date = "2026-09-25T12:00:00Z"
+pr = 10
+url = "https://github.com/leansolving/SqueezeBench/tree/main/SqueezeBench/Problems/RuzsaSzemeredi/Records/Lower/V010"

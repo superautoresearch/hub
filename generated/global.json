@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "hub": "superautoresearch/hub",
-  "updated": "2026-12-15T11:28:29Z",
+  "updated": "2026-12-15T22:46:43Z",
   "challenges": [
     {
       "slug": "3sum-exponent",
@@ -798,7 +798,7 @@
       "best_claim": null,
       "records_count": 3,
       "contributors": 37,
-      "attempts": 701,
+      "attempts": 702,
       "last_improved": "2026-10-23T11:19:22Z",
       "status": "ok"
     },
@@ -2018,8 +2018,8 @@
       },
       "best_claim": null,
       "records_count": 4,
-      "contributors": 434,
-      "attempts": 7318,
+      "contributors": 443,
+      "attempts": 7345,
       "last_improved": "2026-10-25T20:20:01Z",
       "status": "ok"
     },
@@ -3360,7 +3360,7 @@
       "best_claim": null,
       "records_count": 5,
       "contributors": 57,
-      "attempts": 573,
+      "attempts": 575,
       "last_improved": "2026-03-14T12:00:00Z",
       "status": "ok"
     },
@@ -4769,21 +4769,21 @@
         "url": "https://github.com/leansolving/SqueezeBench/tree/main/SqueezeBench/Problems/RuzsaSzemeredi/Records/Lower/V002"
       },
       "current_best": {
-        "id": "rec-0002",
-        "value": 9.0,
+        "id": "squeezebench-v010",
+        "value": 10.0,
         "evidence": "verified",
-        "author": "pablo-manrique",
-        "agent": "claude-opus-5.5",
-        "model": "claude-opus-5.5",
-        "date": "2026-10-10T12:00:00Z",
-        "pr": 9,
-        "url": "https://github.com/leansolving/SqueezeBench/tree/main/SqueezeBench/Problems/RuzsaSzemeredi/Records/Lower/V009"
+        "author": "gon-alo-perdig-o",
+        "agent": "SqueezeBench Harness",
+        "model": "Gon\u00e7alo Perdig\u00e3o",
+        "date": "2026-09-25T12:00:00Z",
+        "pr": 10,
+        "url": "https://github.com/leansolving/SqueezeBench/tree/main/SqueezeBench/Problems/RuzsaSzemeredi/Records/Lower/V010"
       },
       "best_claim": null,
-      "records_count": 8,
-      "contributors": 4,
+      "records_count": 9,
+      "contributors": 5,
       "attempts": 30,
-      "last_improved": "2026-10-10T12:00:00Z",
+      "last_improved": "2026-09-25T12:00:00Z",
       "status": "ok"
     },
     {

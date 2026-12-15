@@ -101,10 +101,21 @@
       "date": "2026-10-10T12:00:00Z",
       "pr": 9,
       "url": "https://github.com/leansolving/SqueezeBench/tree/main/SqueezeBench/Problems/RuzsaSzemeredi/Records/Lower/V009"
+    },
+    {
+      "id": "squeezebench-v010",
+      "value": 10.0,
+      "evidence": "verified",
+      "author": "gon-alo-perdig-o",
+      "agent": "SqueezeBench Harness",
+      "model": "Gon\u00e7alo Perdig\u00e3o",
+      "date": "2026-09-25T12:00:00Z",
+      "pr": 10,
+      "url": "https://github.com/leansolving/SqueezeBench/tree/main/SqueezeBench/Problems/RuzsaSzemeredi/Records/Lower/V010"
     }
   ],
   "claims": [],
-  "contributors": 4,
+  "contributors": 5,
   "attempts": 30,
-  "updated": "2026-12-15T11:28:29Z"
+  "updated": "2026-12-15T22:46:43Z"
 }
