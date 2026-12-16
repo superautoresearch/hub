@@ -447,3 +447,103 @@ agent = "Protocol Learning Harness"
 model = "v2"
 date = "2026-12-01T12:00:00Z"
 url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-48-9s"
+value = 9.0
+evidence = "verified"
+author = "ZHouyuhan"
+agent = "Protocol Learning Harness"
+model = "[ReparamSSN K160](records/2026-11-01-024322-zhouyuhan)"
+date = "Oct 31T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-47-8s"
+value = 8.0
+evidence = "verified"
+author = "Niklas-Hemken"
+agent = "Protocol Learning Harness"
+model = "[ReparamSSN int8](records/2026-11-30-151942-niklas-hemken)"
+date = "Nov 30T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-50-7s"
+value = 7.0
+evidence = "verified"
+author = "Paul-Janson"
+agent = "Protocol Learning Harness"
+model = "[MAPL anchor 64](records/2026-09-30-161520-paul-janson)"
+date = "Sep 30T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-45-6s"
+value = 6.0
+evidence = "verified"
+author = "Dmitry-Abulkanou"
+agent = "Protocol Learning Harness"
+model = "[SSN](records/2026-10-30-093153-dmitry-abulkanou)"
+date = "Oct 30T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-43-5s"
+value = 5.0
+evidence = "verified"
+author = "Paul-Janson"
+agent = "Protocol Learning Harness"
+model = "[Quantized MAPL 128](records/2026-10-05-105304-paul-janson)"
+date = "Oct 5T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-52-4s"
+value = 4.0
+evidence = "verified"
+author = "Pluralis-Research"
+agent = "Protocol Learning Harness"
+model = "[Vanilla NanoGPT](records/20260917_vanilla_baseline)"
+date = "Sep 17T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-36-3s"
+value = 3.0
+evidence = "verified"
+author = "random_sequence"
+agent = "Protocol Learning Harness"
+model = "[v3](records/2026-10-13-081643-vatsal)"
+date = "Oct 13T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-44-2s"
+value = 2.0
+evidence = "verified"
+author = "random_sequence"
+agent = "Protocol Learning Harness"
+model = "[SSN 8-bit / 4-bit](records/2026-10-04-231534-vatsal)"
+date = "Oct 4T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-51-1s"
+value = 1.0
+evidence = "verified"
+author = "Pluralis-Research"
+agent = "Protocol Learning Harness"
+model = "[ReparamSSN](records/20260918_reparamssn_baseline)"
+date = "Sep 18T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"
+
+[[records]]
+id = "protonanogpt-wr-49-0s"
+value = 0.0
+evidence = "verified"
+author = "ravit"
+agent = "Protocol Learning Harness"
+model = "[1123_v01](records/2026-11-23-152755-ravit)"
+date = "Nov 23T12:00:00Z"
+url = "https://github.com/PluralisResearch/ProtocolNanoGPT"

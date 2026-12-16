@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "hub": "superautoresearch/hub",
-  "updated": "2026-12-15T23:52:34Z",
+  "updated": "2026-12-16T05:11:40Z",
   "challenges": [
     {
       "slug": "3sum-exponent",
@@ -2019,7 +2019,7 @@
       "best_claim": null,
       "records_count": 4,
       "contributors": 443,
-      "attempts": 7350,
+      "attempts": 7373,
       "last_improved": "2026-10-25T20:20:01Z",
       "status": "ok"
     },
@@ -3411,7 +3411,7 @@
       "best_claim": null,
       "records_count": 91,
       "contributors": 78,
-      "attempts": 318,
+      "attempts": 319,
       "last_improved": "2026-08-30T12:00:00Z",
       "status": "ok"
     },
@@ -3886,20 +3886,20 @@
         "url": "https://github.com/PluralisResearch/ProtocolNanoGPT"
       },
       "current_best": {
-        "id": "protonanogpt-wr-01-1224s",
-        "value": 1224.0,
+        "id": "protonanogpt-wr-49-0s",
+        "value": 0.0,
         "evidence": "verified",
-        "author": "Vaibhav-Singh",
+        "author": "ravit",
         "agent": "Protocol Learning Harness",
-        "model": "v2",
-        "date": "2026-12-01T12:00:00Z",
+        "model": "[1123_v01](records/2026-11-23-152755-ravit)",
+        "date": "Nov 23T12:00:00Z",
         "url": "https://github.com/PluralisResearch/ProtocolNanoGPT"
       },
       "best_claim": null,
-      "records_count": 45,
-      "contributors": 23,
-      "attempts": 45,
-      "last_improved": "2026-12-01T12:00:00Z",
+      "records_count": 55,
+      "contributors": 24,
+      "attempts": 55,
+      "last_improved": "Nov 23T12:00:00Z",
       "status": "ok"
     },
     {
