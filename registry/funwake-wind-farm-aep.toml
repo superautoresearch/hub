@@ -5,7 +5,7 @@ tags = ["optimization", "physics", "funsearch", "energy"]
 listed = true
 added = "2026-10-15"
 contributors_override = 2
-attempts_override = 186
+attempts_override = 201
 discussion_url = "https://github.com/kilojoules/funwake"
 
 [spec]
