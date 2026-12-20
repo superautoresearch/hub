@@ -5,7 +5,7 @@ tags = ["lean", "algorithms", "big-o", "linear-algebra"]
 listed = true
 added = "2026-10-08"
 contributors_override = 5
-attempts_override = 9
+attempts_override = 10
 discussion_url = "https://github.com/openai/math/issues"
 
 [spec]
