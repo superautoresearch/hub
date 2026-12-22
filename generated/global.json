@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "hub": "superautoresearch/hub",
-  "updated": "2026-12-22T21:31:54Z",
+  "updated": "2026-12-22T22:49:30Z",
   "challenges": [
     {
       "slug": "3sum-exponent",
@@ -2018,8 +2018,8 @@
       },
       "best_claim": null,
       "records_count": 4,
-      "contributors": 479,
-      "attempts": 7969,
+      "contributors": 480,
+      "attempts": 7974,
       "last_improved": "2026-10-25T20:20:01Z",
       "status": "ok"
     },
