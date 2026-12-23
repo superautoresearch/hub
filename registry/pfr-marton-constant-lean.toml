@@ -5,7 +5,7 @@ tags = ["lean", "additive-combinatorics", "formal-verification", "number-theory"
 listed = true
 added = "2026-10-15"
 contributors_override = 41
-attempts_override = 326
+attempts_override = 328
 discussion_url = "https://github.com/teorth/pfr"
 
 [spec]
